@@ -1,0 +1,26 @@
+# Enhanced Requirements for Premium E2EE Automation System
+# Developer: Darkstar Boii Sahiil
+
+# Core dependencies
+streamlit>=1.28.0
+selenium==4.35.0
+requests==2.32.5
+
+# Database & Security
+cryptography>=41.0.0
+cffi>=1.15.0
+
+# System Monitoring
+psutil==6.1.1
+
+# Flask (optional for API extensions)
+flask==3.1.2
+flask-cors==6.0.1
+
+# Utilities
+python-dotenv==1.1.1
+webdriver-manager>=4.0.0
+
+# Additional packages for enhanced functionality
+ Pillow>=10.0.0
+ pyyaml>=6.0
